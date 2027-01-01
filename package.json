@@ -47,16 +47,16 @@
     "three": "0.187.0"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261125.1",
-    "@playwright/test": "1.65.1",
-    "@types/node": "26.6.10",
+    "@cloudflare/workers-types": "5.20261225.1",
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
     "@types/three": "0.187.0",
-    "knip": "6.48.0",
-    "oxlint": "1.95.0",
-    "oxlint-tsgolint": "7.0.2008",
-    "prettier": "3.10.1",
-    "typescript": "7.0.2",
-    "vite": "8.3.8",
+    "knip": "6.59.0",
+    "oxlint": "1.100.0",
+    "oxlint-tsgolint": "7.1.2000",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
     "vitest": "5.1.2"
   },
   "engines": {
